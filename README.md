@@ -4,19 +4,17 @@ Medžuslovjansky prěklad matematičnyh děl Emmy Noether (1882–1935): statje 
 
 [**Čitajte osnovny tekst — PDF, 483 str.**](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/01-noether-isv-Latn-base.pdf) ·
 [Tekst s redakcijnymi popravkami — PDF, 488 str.](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/04-noether-isv-Latn-emendations.pdf) ·
-[Vse fajly izdanja od 27 oktobra 2026](https://github.com/KokunoYumeto/emmy-noether-isv/releases/tag/noether-isv-2026-11-15-r2)
+[Vse fajly izdanja](https://github.com/KokunoYumeto/emmy-noether-isv/releases/tag/noether-isv-2026-11-15-r2)
+
+[Rabočij tekst v LaTeXu · Кирилица (ZIP)](working-texts/noether-isv-Cyrl.zip) · [Razliky medžu izdanjami](https://github.com/KokunoYumeto/emmy-noether#known-differences-between-editions)
+
+Тут јест други вариант кириличного текста с разликамы в математичној нотацији. Статје 41–43 треба сравнити с нємецкым извором.
 
 ## How this was made: AI's failure modes, and what we do about them
 
-Everything here was produced by AI. The translation was made in a first pass mostly by GPT-5.6 Sol (OpenAI Codex,
-reasoning effort ultra) (July and August 2026). Its formulas were then brought into line with the German text, which Claude Opus 5.5 at
-effort max compared page by page with Noether's printed originals (785 page checks, 26 October 2026), in automatic and
-hand rounds by Claude Opus 5.5 at effort max (26-27 October; 2,570 lines in the last hand round), against the known
-failures of AI translation of mathematics: renamed letters, formulas changed or dropped, statements narrowed, passages
-reworked or garbled, sentences and displays dropped, broken layout. Every change passes a release filter, and every PDF
-is checked for lines running into the margin (Claude Opus 5.5 at effort high, 15 November). No person has reviewed the
-translation. What was done in each round, the measured figures and what is still open:
-[How this was made](https://github.com/KokunoYumeto/emmy-noether#how-this-was-made-ais-failure-modes-and-what-we-do-about-them).
+The original works are by Emmy Noether and the authors named in each text. Kurt Hentzelt is the author of Paper 22, edited by Noether. B. L. van der Waerden wrote up her lectures for Paper 34. Max Deuring recorded the lectures of 1929/30. Each contribution has its own rights history.
+
+The translation and typesetting are AI-produced. The German printing is the reference for notation, formulas and footnotes. The translation has no comprehensive human review. See the [editorial account](https://github.com/KokunoYumeto/emmy-noether#how-this-was-made-ais-failure-modes-and-what-we-do-about-them) and the [paper-by-paper qualifications](https://github.com/KokunoYumeto/emmy-noether#known-differences-between-editions).
 
 ## Kako jest stvorjeno izdanje
 
@@ -48,7 +46,7 @@ Izdanje avgusta 2026 (v021) jest v [`source_latin/`](source_latin/) i [`source_c
 
 ## Prava
 
-Emmy Noether umrěla v 1935 godu, zato jej děla sut v obćem dobru v Evropejskom Sojuzu i vsěde, kde srok ohrany konči 70 lět po smrti avtora. V Sjedinjenyh Državah jej statje prvo objavjene v 1931 godu ili pozdněje ostajut ohranjene do 95 lět po objavjenju (statje iz 1931 goda budut slobodne od 1. januara 2027). V měrě, v kakoj izdavatelj imaje prava na prevod, popravky i sazbu izdělane UI, on jih predavaje v obćo dobro po [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Lekcije v zapisu M. Deuringa, dělo H. Kapferera i vklady nazvanyh soavtorov ne sut obuhvačene tutoju izjavoju; prava na nih ostajut u jih avtorov ili naslědnikov.
+Po obćem pravilu EU samostojne děla Emmy Noether, objavjene za jej života, sut v obćem dobru. V Sjedinjenyh Državah to velja za publikacije do 1930 goda uključitelno. Pozdnějše publikacije mogut iměti srok ohrany 95 lět i trěba je prověriti osobno. V měrě, v kakoj izdavatelj imaje prava na prevod, popravky i sazbu izdělane UI, on jih predavaje v obćo dobro po [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Lekcije v zapisu M. Deuringa, dělo H. Kapferera i vklady nazvanyh soavtorov ne sut obuhvačene tutoju izjavoju; prava na nih ostajut u jih avtorov ili naslědnikov.
 
 ---
 
@@ -58,7 +56,7 @@ Emmy Noether umrěla v 1935 godu, zato jej děla sut v obćem dobru v Evropejsko
 
 [**Читајте основны текст — PDF, 502 стр.**](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/01-noether-isv-Cyrl-base.pdf) ·
 [Текст с редакцијными поправками — PDF, 507 стр.](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/04-noether-isv-Cyrl-emendations.pdf) ·
-[Все фајлы издања од 27 октобра 2026](https://github.com/KokunoYumeto/emmy-noether-isv/releases/tag/noether-isv-2026-11-15-r2)
+[Все фајлы издања](https://github.com/KokunoYumeto/emmy-noether-isv/releases/tag/noether-isv-2026-11-15-r2)
 
 ## Како јест створјено издање
 
@@ -90,4 +88,4 @@ Emmy Noether umrěla v 1935 godu, zato jej děla sut v obćem dobru v Evropejsko
 
 ## Права
 
-Emmy Noether умрєла в 1935 году, зато јеј дєла сут в обћем добру в Европејском Сојузу и всєде, кде срок охраны кончи 70 лєт по смрти автора. В Сједињеных Државах јеј статје прво објавјене в 1931 году или позднєје остајут охрањене до 95 лєт по објавјењу (статје из 1931 года будут слободне од 1. јануара 2027). В мєрє, в какој издаватељ имаје права на превод, поправкы и сазбу издєлане УИ, он јих предаваје в обћо добро по [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Лекције в запису M. Deuringa, дєло H. Kapferera и вклады названых соавторов не сут обухвачене тутоју изјавоју; права на них остајут у јих авторов или наслєдников.
+По обћем правилу ЕУ самостојне дєла Emmy Noether, објавјене за јеј живота, сут в обћем добру. В Сједињеных Државах то веља за публикације до 1930 года вкључително. Позднєјше публикације могут имєти срок охраны 95 лєт и трєба је провєрити особно. В мєрє, в какој издаватељ имаје права на превод, поправкы и сазбу издєлане УИ, он јих предаваје в обћо добро по [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Лекције в запису M. Deuringa, дєло H. Kapferera и вклады названых соавторов не сут обухвачене тутоју изјавоју; права на них остајут у јих авторов или наслєдников.
