@@ -10,6 +10,34 @@ Medžuslovjansky prěklad matematičnyh děl Emmy Noether (1882–1935): statje 
 
 Тут јест други вариант кириличного текста с разликамы в математичној нотацији. Статје 41–43 треба сравнити с нємецкым извором.
 
+## Izbrane matematične raboty, 1907–1930, s slovnikom (22 decembra 2026)
+
+Trideset i tri raboty v němečskom i medžuslovjanskom, s slovnikom prědloženyh terminov i metodoju, ktoroju sut izbrane. Za te raboty tutoj tekst jest novějši než tekst polnogo izdanja.
+
+- [**Kniga: PDF, 976 str.**](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-selected-2026-12-22/noether-selected-papers-1907-1930-interslavic.pdf) Němečsky tekst, medžuslovjansky v latinici i v kirilici, slovnik i metoda.
+- [**Slovnik i metoda: PDF, 59 str.**](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-selected-2026-12-22/interslavic-mathematical-dictionary.pdf) 1191 terminov i slova, iz ktoryh sut tvorjene.
+- Slovnik kako tabely (TSV): [terminy](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-selected-2026-12-22/interslavic-mathematical-terms.tsv), [slova](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-selected-2026-12-22/interslavic-mathematical-words.tsv).
+- [LaTeX (ZIP)](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-selected-2026-12-22/noether-selected-papers-1907-1930-interslavic-latex.zip), [vse fajly](https://github.com/KokunoYumeto/emmy-noether-isv/releases/tag/noether-isv-selected-2026-12-22).
+
+Vse to jest rabota umětnoj inteligencije: prěvod, slova, sravnjenje i opis metody. Nikto, kto rabotaje s medžuslovjanskym, ješče ne jest to prověril. Slova sut prědloženja. Ako ljudi, ktori upotrěbjajut medžuslovjansky, imajut drugo slovo, ili pozdněje izberut drugo, to slovo jest pravo. Komentary sut prijemne, v vsakom slovjanskom jezyku ili v anglijskom, na [stranici issues](https://github.com/KokunoYumeto/emmy-noether-isv/issues). Najlěpje jest napisati čislo termina, ili rabotu i stranicu.
+
+## In English: selected papers with a mathematical dictionary (22 December 2026)
+
+Interslavic is a language made from what the Slavic languages have in common. Someone who speaks one of them understands a good part of it without having learnt it. Mathematics may suit such a language well: a mathematical text defines its words before it uses them, its sentences return in a few forms, and the formulas are the same everywhere.
+
+This edition has thirty-three papers by Emmy Noether, 1907 to 1930 (1–16, 18–31, 33, 35 and 36 of the collected edition), in the German original and in Interslavic, in Latin and in Cyrillic letters. As far as we know, Interslavic had no settled words for this part of mathematics. The dictionary proposes some: 1,191 terms, and the 195 Slavic and 178 international words they are made of. For each Slavic word it says what the choice rests on and gives the words used in Polish, Czech, Croatian, Bulgarian, Russian and Ukrainian. A short text describes the method.
+
+- [**The book: PDF, 976 pages**](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-selected-2026-12-22/noether-selected-papers-1907-1930-interslavic.pdf)
+- [**The dictionary and the method: PDF, 59 pages**](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-selected-2026-12-22/interslavic-mathematical-dictionary.pdf)
+- The dictionary as tables (TSV): [terms](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-selected-2026-12-22/interslavic-mathematical-terms.tsv), [words](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-selected-2026-12-22/interslavic-mathematical-words.tsv)
+- [The LaTeX (ZIP)](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-selected-2026-12-22/noether-selected-papers-1907-1930-interslavic-latex.zip), with a note on translating it into a further language; [all files](https://github.com/KokunoYumeto/emmy-noether-isv/releases/tag/noether-isv-selected-2026-12-22)
+
+All of this is the work of AI, and the words are suggestions. Nobody who works on Interslavic has reviewed them. Where the users of Interslavic have settled on another word, or settle on one later, theirs is the one to use. Comments are welcome in the [issues](https://github.com/KokunoYumeto/emmy-noether-isv/issues), in any Slavic language or in English; the number of the term, or the paper and the page, is enough.
+
+The text was translated by OpenAI Codex, mainly with GPT-5.6 Sol (reasoning effort ultra), and corrected by GPT-6 Astra (ultra) and Anthropic Claude Opus 5.5 (effort max). Claude Opus 5.6 (effort extra high) then read all thirty-three papers beside the German, corrected them, translated anew the passages that had been made from the English, compared the words with the [official dictionary](https://interslavic-dictionary.com) and wrote the dictionary and the description of the method. Claude Opus 5.6 (effort max) built the book. Generated under the coordination of Floris Alderliefste.
+
+For these thirty-three papers this text is newer than the one in the complete edition described below, and where its words differ from the dictionary of August 2026, the new dictionary gives the words now used.
+
 ## How this was made: AI's failure modes, and what we do about them
 
 The original works are by Emmy Noether and the authors named in each text. Kurt Hentzelt is the author of Paper 22, edited by Noether. B. L. van der Waerden wrote up her lectures for Paper 34. Max Deuring recorded the lectures of 1929/30. Each contribution has its own rights history.
@@ -57,6 +85,17 @@ Po obćem pravilu EU samostojne děla Emmy Noether, objavjene za jej života, su
 [**Читајте основны текст — PDF, 502 стр.**](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/01-noether-isv-Cyrl-base.pdf) ·
 [Текст с редакцијными поправками — PDF, 507 стр.](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-2026-11-15-r2/04-noether-isv-Cyrl-emendations.pdf) ·
 [Все фајлы издања](https://github.com/KokunoYumeto/emmy-noether-isv/releases/tag/noether-isv-2026-11-15-r2)
+
+## Избране математичне работы, 1907–1930, с словником (22 децембра 2026)
+
+Тридесет и три работы в нємечском и меджусловјанском, с словником прєдложеных терминов и методоју, ктороју сут избране. За те работы тутој текст јест новєјши неж текст полного издања.
+
+- [**Книга: PDF, 976 стр.**](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-selected-2026-12-22/noether-selected-papers-1907-1930-interslavic.pdf) Нємечскы текст, меджусловјанскы в латиници и в кирилици, словник и метода.
+- [**Словник и метода: PDF, 59 стр.**](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-selected-2026-12-22/interslavic-mathematical-dictionary.pdf) 1191 терминов и слова, из кторых сут творјене.
+- Словник како табелы (TSV): [термины](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-selected-2026-12-22/interslavic-mathematical-terms.tsv), [слова](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-selected-2026-12-22/interslavic-mathematical-words.tsv).
+- [LaTeX (ZIP)](https://github.com/KokunoYumeto/emmy-noether-isv/releases/download/noether-isv-selected-2026-12-22/noether-selected-papers-1907-1930-interslavic-latex.zip), [все фајлы](https://github.com/KokunoYumeto/emmy-noether-isv/releases/tag/noether-isv-selected-2026-12-22).
+
+Все то јест работа умєтној интелигенције: прєвод, слова, сравњење и опис методы. Никто, кто работаје с меджусловјанскым, јешче не јест то провєрил. Слова сут прєдложења. Ако људи, ктори употрєбјајут меджусловјанскы, имајут друго слово, или позднєје изберут друго, то слово јест право. Коментары сут пријемне, в всаком словјанском језыку или в англијском, на [страници issues](https://github.com/KokunoYumeto/emmy-noether-isv/issues). Најлєпје јест написати число термина, или работу и страницу.
 
 ## Како јест створјено издање
 
